@@ -1,0 +1,16 @@
+name: KingdomNametags
+version: 2.0.3
+main: com.kingdom.nametags.KingdomNametags
+api-version: '1.21'
+author: Kingdom OG
+softdepend: [PlaceholderAPI, LuckPerms]
+commands:
+  kingdomtags:
+    description: KingdomNametags main command
+    aliases: [ktags, knametags]
+    usage: /kingdomtags <reload|toggle>
+permissions:
+  kingdomtags.reload:
+    default: op
+  kingdomtags.toggle:
+    default: true

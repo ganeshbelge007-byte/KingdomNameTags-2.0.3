@@ -1,0 +1,22 @@
+# KingdomNametags 2.0.3 - editable with any text editor
+settings:
+  refresh-ticks: 40
+  use-placeholderapi: true
+  hide-own-nametag: false
+  disabled-worlds: []
+
+# First matching permission group wins. Players without a matching permission use default.
+groups:
+  kingdom:
+    permission: "kingdomtags.group.kingdom"
+    priority: 100
+    prefix: "&#FFB52E&lKINGDOM &8| &#FFFFFF"
+    suffix: " &7❤ &#FF5555%health%"
+  default:
+    permission: ""
+    priority: 0
+    prefix: "&#55FFFF"
+    suffix: ""
+
+# Text is MiniMessage-like legacy color support: &a and hex &#RRGGBB.
+# PlaceholderAPI placeholders work when PlaceholderAPI is installed.
